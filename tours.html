@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/x-icon" href="images/icon.ico">
+    <title>Каталог туров — Beyond Horizon</title>
+    <link rel="stylesheet" href="style/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="tours.css">
+</head>
+<body>
+
+    <header>
+        <nav class="container">
+            <a href="index.html" class="logo">
+                <img src="images/icon.png" alt="Beyond Horizon">
+            </a>
+            <div class="nav-links">
+                <a href="index.html">О нас</a>
+                <a href="contacts.html">Контакты</a>
+                <a href="404.html">Случайный тур</a>
+                <a href="tours.html" class="active">Каталог</a>
+                <a href="404.html">Типы отдыха</a>
+            </div>
+            <a href="cart.html" class="btn btn-primary cart-btn">Корзина</a>
+        </nav>
+    </header>
+
+    <section class="page-header container">
+        <h1>Каталог туров</h1>
+        <p>Выберите направление по душе — от пляжей Бали до ледников Шпицбергена.</p>
+    </section>
+<!-- туры -->
+    <main class="container">
+        <div class="tour-grid">
+
+            <!-- 1. Бали -->
+            <div class="tour-card">
+                <img src="images/bali.jpg" alt="Бали">
+                <div class="tour-info">
+                    <h3>Бали, Индонезия</h3>
+                    <p>7 ночей · AI · Всё включено</p>
+                    <div class="tour-footer">
+                        <span class="price">800 $</span>
+                        <button class="btn btn-outline"
+                                data-title="Бали, Индонезия"
+                                data-desc="7 ночей · AI · Всё включено"
+                                data-price="800"
+                                data-img="images/bali.jpg">
+                            Забронировать
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 2. Пекин -->
+            <div class="tour-card">
+                <img src="images/pekin.jpg" alt="Пекин">
+                <div class="tour-info">
+                    <h3>Пекин, КНР</h3>
+                    <p>10 ночей · AI · Всё включено</p>
+                    <div class="tour-footer">
+                        <span class="price">1000 $</span>
+                        <button class="btn btn-outline"
+                                data-title="Пекин, КНР"
+                                data-desc="10 ночей · AI · Всё включено"
+                                data-price="1000"
+                                data-img="images/pekin.jpg">
+                            Забронировать
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 3. Токио -->
+            <div class="tour-card">
+                <img src="images/tokyo.jpg" alt="Токио">
+                <div class="tour-info">
+                    <h3>Токио, Япония</h3>
+                    <p>5 ночей · AI · Всё включено</p>
+                    <div class="tour-footer">
+                        <span class="price">1300 $</span>
+                        <button class="btn btn-outline"
+                                data-title="Токио, Япония"
+                                data-desc="5 ночей · AI · Всё включено"
+                                data-price="1300"
+                                data-img="images/tokyo.jpg">
+                            Забронировать
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 4. Рейкьявик -->
+            <div class="tour-card">
+                <img src="images/island.jpg" alt="Исландия">
+                <div class="tour-info">
+                    <h3>Рейкьявик, Исландия</h3>
+                    <p>6 ночей · AI · Всё включено</p>
+                    <div class="tour-footer">
+                        <span class="price">1800 $</span>
+                        <button class="btn btn-outline"
+                                data-title="Рейкьявик, Исландия"
+                                data-desc="6 ночей · AI · Всё включено"
+                                data-price="1800"
+                                data-img="images/island.jpg">
+                            Забронировать
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 5. Санторини -->
+            <div class="tour-card">
+                <img src="images/santorini.jpg" alt="Санторини">
+                <div class="tour-info">
+                    <h3>Санторини, Италия</h3>
+                    <p>7 ночей · AI · Всё включено</p>
+                    <div class="tour-footer">
+                        <span class="price">2800 $</span>
+                        <button class="btn btn-outline"
+                                data-title="Санторини, Италия"
+                                data-desc="7 ночей · AI · Всё включено"
+                                data-price="2800"
+                                data-img="images/santorini.jpg">
+                            Забронировать
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 6. Шпицберген -->
+            <div class="tour-card">
+                <img src="images/spitsbergen.jpg" alt="Шпицберген">
+                <div class="tour-info">
+                    <h3>Шпицберген, Норвегия</h3>
+                    <p>10 ночей · AI · Всё включено</p>
+                    <div class="tour-footer">
+                        <span class="price">2500 $</span>
+                        <button class="btn btn-outline"
+                                data-title="Шпицберген, Норвегия"
+                                data-desc="10 ночей · AI · Всё включено"
+                                data-price="2500"
+                                data-img="images/spitsbergen.jpg">
+                            Забронировать
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 7. Мадагаскар -->
+            <div class="tour-card">
+                <img src="images/madagascar.jpg" alt="Мадагаскар">
+                <div class="tour-info">
+                    <h3>Мадагаскар</h3>
+                    <p>7 ночей · AI · Всё включено</p>
+                    <div class="tour-footer">
+                        <span class="price">3800 $</span>
+                        <button class="btn btn-outline"
+                                data-title="Мадагаскар"
+                                data-desc="7 ночей · AI · Всё включено"
+                                data-price="3800"
+                                data-img="images/madagascar.jpg">
+                            Забронировать
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 8. Мальдивы -->
+            <div class="tour-card">
+                <img src="images/maldives.jpg" alt="Мальдивы">
+                <div class="tour-info">
+                    <h3>Мальдивы</h3>
+                    <p>14 ночей · AI · Всё включено</p>
+                    <div class="tour-footer">
+                        <span class="price">5800 $</span>
+                        <button class="btn btn-outline"
+                                data-title="Мальдивы"
+                                data-desc="14 ночей · AI · Всё включено"
+                                data-price="5800"
+                                data-img="images/maldives.jpg">
+                            Забронировать
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 9. Дубай (дополнительно) -->
+            <div class="tour-card">
+                <img src="images/dubai.jpg" alt="Дубай">
+                <div class="tour-info">
+                    <h3>Дубай, ОАЭ</h3>
+                    <p>7 ночей · AI · Всё включено</p>
+                    <div class="tour-footer">
+                        <span class="price">2100 $</span>
+                        <button class="btn btn-outline"
+                                data-title="Дубай, ОАЭ"
+                                data-desc="7 ночей · AI · Всё включено"
+                                data-price="2100"
+                                data-img="images/dubai.jpg">
+                            Забронировать
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 10. Париж (дополнительно) -->
+            <div class="tour-card">
+                <img src="images/paris.jpg" alt="Париж">
+                <div class="tour-info">
+                    <h3>Париж, Франция</h3>
+                    <p>5 ночей · BB · Завтраки</p>
+                    <div class="tour-footer">
+                        <span class="price">1600 $</span>
+                        <button class="btn btn-outline"
+                                data-title="Париж, Франция"
+                                data-desc="5 ночей · BB · Завтраки"
+                                data-price="1600"
+                                data-img="images/paris.jpg">
+                            Забронировать
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 11. Рим (дополнительно) -->
+            <div class="tour-card">
+                <img src="images/rome.jpg" alt="Рим">
+                <div class="tour-info">
+                    <h3>Рим, Италия</h3>
+                    <p>6 ночей · BB · Завтраки</p>
+                    <div class="tour-footer">
+                        <span class="price">1400 $</span>
+                        <button class="btn btn-outline"
+                                data-title="Рим, Италия"
+                                data-desc="6 ночей · BB · Завтраки"
+                                data-price="1400"
+                                data-img="images/rome.jpg">
+                            Забронировать
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 12. Стамбул (дополнительно) -->
+            <div class="tour-card">
+                <img src="images/istanbul.jpg" alt="Стамбул">
+                <div class="tour-info">
+                    <h3>Стамбул, Турция</h3>
+                    <p>5 ночей · AI · Всё включено</p>
+                    <div class="tour-footer">
+                        <span class="price">950 $</span>
+                        <button class="btn btn-outline"
+                                data-title="Стамбул, Турция"
+                                data-desc="5 ночей · AI · Всё включено"
+                                data-price="950"
+                                data-img="images/istanbul.jpg">
+                            Забронировать
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <footer>
+        <div class="container footer-top">
+            <div class="footer-feature"><span>🔒</span> Безопасная оплата</div>
+            <div class="footer-feature"><span>🎧</span> Персональная поддержка</div>
+            <div class="footer-feature"><span>🌿</span> Ответственные путешествия</div>
+            <div class="footer-feature"><span>🏷️</span> Эксклюзивные предложения</div>
+        </div>
+        <div class="container footer-bottom">
+            <div class="footer-links">
+                <a href="#">Правовая информация</a>
+                <a href="#">Конфиденциальность</a>
+                <a href="#">Общие условия</a>
+                <a href="contacts.html">Контакты</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Скрипт добавления в корзину -->
+    <script>
+document.addEventListener('DOMContentLoaded', function () {
+    const buttons = document.querySelectorAll('.tour-card .btn-outline');
+
+    buttons.forEach(btn => {
+        btn.addEventListener('click', function () {
+            const tour = {
+                title: this.dataset.title,
+                desc: this.dataset.desc,
+                price: parseInt(this.dataset.price) || 0,
+                img: this.dataset.img,
+                qty: 1
+            };
+
+            let cart = JSON.parse(localStorage.getItem('cart')) || [];
+            const existing = cart.find(item => item.title === tour.title);
+
+            if (existing) {
+                existing.qty += 1;
+            } else {
+                cart.push(tour);
+            }
+
+            localStorage.setItem('cart', JSON.stringify(cart));
+
+            // Меняем текст навсегда 
+            this.textContent = 'Добавлено в корзину ✓';
+            this.style.background = '#d1fae5';
+            this.style.color = '#065f46';
+            this.style.borderColor = '#a7f3d0';
+            this.disabled = true; // чтобы нельзя было нажать повторно (опционально)
+        });
+    });
+});
+</script>
+
+</body>
+</html>

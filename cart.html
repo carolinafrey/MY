@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/x-icon" href="images/icon.ico">
+    <title>Корзина — Beyond Horizon</title>
+    <link rel="stylesheet" href="style/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="cart.css">
+</head>
+<body>
+
+    <header>
+        <nav class="container">
+            <a href="index.html" class="logo">
+                <img src="images/icon.png" alt="Beyond Horizon">
+            </a>
+            <div class="nav-links">
+                <a href="index.html">О нас</a>
+                <a href="contacts.html">Контакты</a>
+                <a href="404.html">Случайный тур</a>
+                <a href="tours.html">Каталог</a>
+                <a href="404.html">Типы отдыха</a>
+            </div>
+            <button class="btn btn-primary cart-btn">Корзина</button>
+        </nav>
+    </header>
+
+    <section class="page-header container">
+        <h1>Корзина</h1>
+        <p>Проверьте выбранные туры и оформите бронирование.</p>
+    </section>
+
+    <main class="container">
+    <div class="cart-layout">
+
+        <!-- Список туров -->
+        <div class="cart-items" id="cartItems">
+            <!-- сюда скрипт вставит карточки туров -->
+        </div>
+
+        <!-- Блок итогов (справа на десктопе) -->
+        <aside class="cart-summary">
+            <h2>Ваш заказ</h2>
+
+            <div class="summary-row">
+                <span>Туры (0)</span>
+                <span>0 $</span>
+            </div>
+            <div class="summary-row">
+                <span>Скидка</span>
+                <span>0 $</span>
+            </div>
+            <div class="summary-row total">
+                <span>Итого</span>
+                <span>0 $</span>
+            </div>
+
+            <button class="btn btn-primary checkout-btn">Оформить заказ</button>
+            <a href="index.html" class="back-link">← Продолжить выбор туров</a>
+        </aside>
+
+    </div>
+</main>
+
+    <footer>
+        <div class="container footer-top">
+            <div class="footer-feature"><span>🔒</span> Безопасная оплата</div>
+            <div class="footer-feature"><span>🎧</span> Персональная поддержка</div>
+            <div class="footer-feature"><span>🌿</span> Ответственные путешествия</div>
+            <div class="footer-feature"><span>🏷️</span> Эксклюзивные предложения</div>
+        </div>
+        <div class="container footer-bottom">
+            <div class="footer-links">
+                <a href="#">Правовая информация</a>
+                <a href="#">Конфиденциальность</a>
+                <a href="#">Общие условия</a>
+                <a href="contacts.html">Контакты</a>
+            </div>
+            <div class="socials">
+                <a href="#">Fb</a>
+                <a href="#">Ig</a>
+                <a href="#">Yt</a>
+            </div>
+        </div>
+    </footer>
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+    const cartItemsContainer = document.getElementById('cartItems');
+    const summaryRows = document.querySelectorAll('.summary-row');
+
+    function getCart() {
+        return JSON.parse(localStorage.getItem('cart')) || [];
+    }
+
+    function saveCart(cart) {
+        localStorage.setItem('cart', JSON.stringify(cart));
+    }
+
+    function renderCart() {
+        const cart = getCart();
+        cartItemsContainer.innerHTML = '';
+
+        if (cart.length === 0) {
+            cartItemsContainer.innerHTML = `
+                <div style="padding: 40px; text-align: center; background: var(--bg-light); border-radius: 16px; color: var(--gray-text);">
+                    🛒 Корзина пуста. <a href="index.html" style="color: var(--primary-blue);">Выбрать тур</a>
+                </div>
+            `;
+            updateSummary(0, 0);
+            return;
+        }
+
+        cart.forEach((item, index) => {
+            const div = document.createElement('div');
+            div.className = 'cart-item';
+            div.innerHTML = `
+                <img src="${item.img}" alt="${item.title}">
+                <div class="cart-item-info">
+                    <h3>${item.title}</h3>
+                    <p>${item.desc}</p>
+                    <span class="cart-item-price">${item.price} $</span>
+                </div>
+                <div class="cart-item-actions">
+                    <div class="qty-control">
+                        <button type="button" class="qty-btn" data-action="minus" data-index="${index}">−</button>
+                        <span class="qty-value">${item.qty}</span>
+                        <button type="button" class="qty-btn" data-action="plus" data-index="${index}">+</button>
+                    </div>
+                    <button type="button" class="remove-btn" data-index="${index}">Удалить</button>
+                </div>
+            `;
+            cartItemsContainer.appendChild(div);
+        });
+
+        // Считаем итог
+        const total = cart.reduce((sum, item) => sum + item.price * item.qty, 0);
+        updateSummary(cart.length, total);
+    }
+
+    function updateSummary(count, total) {
+        if (summaryRows[0]) {
+            summaryRows[0].children[0].textContent = `Туры (${count})`;
+            summaryRows[0].children[1].textContent = `${total} $`;
+        }
+        if (summaryRows[2]) {
+            summaryRows[2].children[1].textContent = `${total} $`;
+        }
+    }
+
+    // Делегирование событий
+    cartItemsContainer.addEventListener('click', function (e) {
+        const cart = getCart();
+
+        // Удаление
+        if (e.target.classList.contains('remove-btn')) {
+            const index = parseInt(e.target.dataset.index);
+            cart.splice(index, 1);
+            saveCart(cart);
+            renderCart();
+        }
+
+        // + / −
+        if (e.target.classList.contains('qty-btn')) {
+            const index = parseInt(e.target.dataset.index);
+            const action = e.target.dataset.action;
+
+            if (action === 'plus') {
+                cart[index].qty += 1;
+            } else if (action === 'minus' && cart[index].qty > 1) {
+                cart[index].qty -= 1;
+            }
+
+            saveCart(cart);
+            renderCart();
+        }
+    });
+
+    renderCart();
+});
+</script>
+</body>
+</html>

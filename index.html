@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/x-icon" href="images/icon.ico">
+    <title>Путешествие мечты</title>
+    <link rel="stylesheet" href="style/styles.css">
+    <!-- Подключение шрифта (опционально) -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav class="container">
+            <a href="#" class="logo">
+            <img src="images/icon.png" alt="Beyond Horizon">
+        </a>
+            <div class="nav-links">
+                <a href="about.html">О нас</a>
+                <a href="contacts.html">Контакты</a>
+                <a href="404.html">Случайный тур</a>
+                <a href="tours.html">Каталог</a>
+                <a href="404.html">Типы отдыха</a>
+            </div>
+            <button class="btn btn-primary cart-btn">
+                <a href="cart.html">Корзина</a>
+            </button>
+        </nav>
+    </header>
+    <section class="hero container">    
+        <div class="hero-content">
+            <h1>Узнай что за горизонтом</h1>
+            <p class="subtitle">Откройте мир за пределами привычного.<br>Интересные локации, лучшие гиды, комфортабельные условия у нас!</p>
+
+            <div class="search-bar">
+                <div class="input-group">
+                    <label>Локация</label>
+                     <select id="location">
+                       <optgroup label="Европа">
+                          <option value="italy">Италия</option>
+                          <option value="spain">Испания</option>
+                          <option value="greece">Греция</option>
+                          <option value="france">Франция</option>
+                      </optgroup>
+
+                        <optgroup label="Азия">
+                          <option value="thailand">Таиланд</option>
+                          <option value="vietnam">Вьетнам</option>
+                          <option value="japan">Япония</option>
+                     </optgroup>
+
+                        <optgroup label="Ближний Восток">
+                           <option value="uae">ОАЭ</option>
+                           <option value="turkey">Турция</option>
+                           <option value="egypt">Египет</option>
+                       </optgroup>
+                       <optgroup label="Океания">
+                          <option value="australia">Австралия</option>
+                          <option value="new-zealand">Новая Зеландия</option>
+                     </select>
+                </div>
+                <div class="input-group">
+                    <label for="date">Дата</label>
+                     <input type="date" id="date">   
+                     <!-- показывает календарь -->
+        </select>
+                </div>
+                <div class="input-group">
+                    <label for="guests">Туристы</label>
+                    <select id="guests">
+                        <option value="" disabled selected>Количество</option>
+                        <option value="1">1</option>
+                        <option value="2">2</option>
+                        <option value="3">3</option>
+                        <option value="4">4</option>
+        </select>
+                </div>
+                <button class="btn btn-primary">Выбрать тур</button>
+            </div>
+        </div>
+  <!-- Коллаж картинок  -->
+        <div class="hero-gallery">
+            <div class="img-wrapper tall">
+                <img src="images/maldivs.jpg" alt="Мальдивы" title="Райский остров"> 
+            </div>
+            <div class="img-wrapper small">
+                <img src="images/dawn.jpg" alt="Рассвет" title="Встретить рассвет">
+            </div>
+            <div class="img-wrapper small">
+                <img src="images/mountains.jpg" alt="Горы">
+            </div>
+        </div>
+    </section>
+
+<!-- Типы отдыха -->
+    <section class="categories container">
+        <h2>Выберите тип отдыха</h2>
+        <div class="category-list">
+            <div class="category-item">
+                <div class="circle-img" style="background-image: url('images/beach.jpg');"></div>
+                <p>Пляж</p>
+            </div>
+            <div class="category-item">
+                <div class="circle-img" style="background-image: url('images/desert.jpg');"></div>
+                <p>Пустыня</p>
+            </div>
+            <div class="category-item">
+                <div class="circle-img" style="background-image: url('images/culture.jpg');"></div>
+                <p>Культура</p>
+            </div>
+            <div class="category-item">
+                <div class="circle-img" style="background-image: url('images/winter.jpg');"></div>
+                <p>Зима</p>
+            </div>
+            <div class="category-item">
+                <div class="circle-img" style="background-image: url('images/mountains\ 2.jpg');"></div>
+                <p>Горы</p>
+            </div>
+            <div class="category-item">
+                <div class="circle-img" style="background-image: url('images/city.jpg');"></div>
+                <p>Город</p>
+            </div>
+        </div>
+    </section>
+
+<!-- Каталог туров -->
+    <section class="catalog container">
+        <div class="catalog-header">
+        <h2>Каталог туров</h2>
+        <a href="tours.html" class="btn btn-outline view-more-btn">Посмотреть больше →</a>
+    </div>
+        <div class="tour-grid">
+            <!-- Карточка 1 -->
+            <div class="tour-card">
+              <img src="images/bali.jpg" alt="Бали">
+             <div class="tour-info">
+                <h3>Бали, Индонезия</h3>
+                <p>7 ночей · AI · Всё включено</p>
+            <div class="tour-footer">
+                  <span class="price">800 $</span>
+                  <button class="btn btn-outline"
+                    data-title="Бали, Индонезия"
+                    data-desc="7 ночей · AI · Всё включено"
+                    data-price="800"
+                    data-img="images/bali.jpg">
+                    Забронировать
+                 </button>
+             </div>
+             </div>
+             </div>
+            <!-- Карточка 2 -->
+            <div class="tour-card">
+                <img src="images/pekin.jpg" alt="Китай">
+                <div class="tour-info">
+                    <h3>Пекин, КНР</h3>
+                    <p>10 ночей · AI · Всё включено</p>
+                    <div class="tour-footer">
+                        <span class="price">1000 $</span>
+                        <button class="btn btn-outline"
+                    data-title="Пекин, КНР"
+                    data-desc="10 ночей · AI · Всё включено"
+                    data-price="1000"
+                    data-img="images/pekin.jpg">
+                       Забронировать
+                       </button>
+                    </div>
+                </div>
+            </div>
+            <!-- Карточка 3 -->
+            <div class="tour-card">
+                <img src="images/tokyo.jpg" alt="Токио">
+                <div class="tour-info">
+                    <h3>Токио, Япония</h3>
+                    <p>5 ночей · AI · Всё включено</p>
+                    <div class="tour-footer">
+                        <span class="price">1300 $</span>
+                        <button class="btn btn-outline"
+                         data-title="Токио, Япония"
+                         data-desc="5 ночей · AI · Всё включено"
+                         data-price="1300"
+                          data-img="images/tokyo.jpg">
+                         Забронировать
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <!-- Карточка 4 -->
+            <div class="tour-card">
+                <img src="images/island.jpg" alt="Исландия">
+                <div class="tour-info">
+                    <h3>Рейкьявик, Исландия</h3>
+                    <p>6 ночей · AI · Всё включено</p>
+                    <div class="tour-footer">
+                        <span class="price">1800 $</span>
+                        <button class="btn btn-outline"
+                         data-title="Рейкьявик, Исландия"
+                          data-desc="6 ночей · AI · Всё включено"
+                         data-price="1800"
+                         data-img="images/island.jpg">
+                         Забронировать
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+ <!-- Преимущества -->
+    <section class="features container">
+        <div class="features-list">
+            <div class="feature-item">
+                <div class="icon">🛡️</div>
+                <div>
+                    <h4>Безопасное бронирование</h4>
+                    <p>Ваши данные защищены, а платежи на 100% безопасны</p>
+                </div>
+            </div>
+            <div class="feature-item">
+                <div class="icon">🎧</div>
+                <div>
+                    <h4>Поддержка 24/7</h4>
+                    <p>Наша команда сопровождает вас на каждом этапе</p>
+                </div>
+            </div>
+            <div class="feature-item">
+                <div class="icon">💎</div>
+                <div>
+                    <h4>Гарантия лучших цен</h4>
+                    <p>Найдите самые выгодные предложения без скрытых комиссий</p>
+                </div>
+            </div>
+        </div>
+        <div class="features-image">
+            <img src="images/card.jpeg" alt="Путешествие">
+        </div>
+    </section>
+
+    <!-- Отзывы -->
+    <section class="reviews container">
+        <h2>Отзывы</h2>
+        <p class="section-sub">Они много путешествовали и делятся опытом.</p>
+        
+        <div class="review-card">
+            <div class="review-img">
+                 <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=400" alt="Турист">
+            </div>
+            <div class="review-content">
+                <p>Незабываемое путешествие от начала и до конца. Идеальная организация и отличные советы! Горячо рекомендую!</p>
+                <div class="author">
+                    <strong>Татьяна Климович</strong>
+                    <div class="stars">★★★★★</div>
+                </div>
+            </div>
+            <div class="review-nav">
+                <button class="arrow-btn">→</button>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container footer-top">
+            <div class="footer-feature">
+                <span>🔒</span> Безопасная оплата
+            </div>
+            <div class="footer-feature">
+                <span>🎧</span> Персональная поддержка
+            </div>
+            <div class="footer-feature">
+                <span>🌿</span> Ответственные путешествия
+            </div>
+            <div class="footer-feature">
+                <span>🏷️</span> Эксклюзивные предложения
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <div class="footer-links">
+                <a href="#">Правовая информация</a>
+                <a href="#">Конфиденциальность</a>
+                <a href="#">Общие условия</a>
+                <a href="#">Контакты</a>
+            </div>
+            <div class="socials">
+                <a href="#">Fb</a>
+                <a href="#">Ig</a>
+                <a href="#">Yt</a>
+            </div>
+        </div>
+    </footer>
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+    const buttons = document.querySelectorAll('.tour-card .btn-outline');
+
+    buttons.forEach(btn => {
+        btn.addEventListener('click', function () {
+            const tour = {
+                title: this.dataset.title,
+                desc: this.dataset.desc,
+                price: parseInt(this.dataset.price) || 0,
+                img: this.dataset.img,
+                qty: 1
+            };
+
+            let cart = JSON.parse(localStorage.getItem('cart')) || [];
+            const existing = cart.find(item => item.title === tour.title);
+
+            if (existing) {
+                existing.qty += 1;
+            } else {
+                cart.push(tour);
+            }
+
+            localStorage.setItem('cart', JSON.stringify(cart));
+
+            // Меняем текст навсегда
+            this.textContent = 'Добавлено в корзину ✓';
+            this.style.background = '#d1fae5';
+            this.style.color = '#065f46';
+            this.style.borderColor = '#a7f3d0';
+            this.disabled = true; // чтобы нельзя было нажать повторно 
+        });
+    });
+});
+</script>
+</body>
+</html>
